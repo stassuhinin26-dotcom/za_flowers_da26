@@ -1,0 +1,6 @@
+const flowerCursor = document.getElementById('flower');
+
+document.addEventListener('mousemove', (e) => {
+  flowerCursor.style.left = ${e.pageX}px;
+  flowerCursor.style.top = ${e.pageY}px;
+});
